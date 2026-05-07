@@ -1,0 +1,124 @@
+{
+"watches": [
+  {
+    "id": 1,
+    "name": "Rolex Submariner",
+    "price": 12000,
+    "image": "https://example.com/images/watch-1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Apple Watch Series 9",
+    "price": 399,
+    "image": "https://example.com/images/watch-2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Casio G-Shock",
+    "price": 150,
+    "image": "https://example.com/images/watch-3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Omega Speedmaster",
+    "price": 6500,
+    "image": "https://example.com/images/watch-4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Seiko Prospex",
+    "price": 850,
+    "image": "https://example.com/images/watch-5.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Tag Heuer Carrera",
+    "price": 3200,
+    "image": "https://example.com/images/watch-6.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Fossil Gen 6",
+    "price": 299,
+    "image": "https://example.com/images/watch-7.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Citizen Eco-Drive",
+    "price": 450,
+    "image": "https://example.com/images/watch-8.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Tissot PRX",
+    "price": 700,
+    "image": "https://example.com/images/watch-9.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Patek Philippe Nautilus",
+    "price": 95000,
+    "image": "https://example.com/images/watch-10.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Garmin Fenix 7",
+    "price": 799,
+    "image": "https://example.com/images/watch-11.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Huawei Watch GT",
+    "price": 220,
+    "image": "https://example.com/images/watch-12.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Samsung Galaxy Watch 6",
+    "price": 349,
+    "image": "https://example.com/images/watch-13.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Timex Expedition",
+    "price": 90,
+    "image": "https://example.com/images/watch-14.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Breitling Navitimer",
+    "price": 7800,
+    "image": "https://example.com/images/watch-15.jpg"
+  },
+  {
+    "id": 16,
+    "name": "MVMT Classic",
+    "price": 120,
+    "image": "https://example.com/images/watch-16.jpg"
+  },
+  {
+    "id": 17,
+    "name": "Daniel Wellington Iconic",
+    "price": 180,
+    "image": "https://example.com/images/watch-17.jpg"
+  },
+  {
+    "id": 18,
+    "name": "Hublot Big Bang",
+    "price": 14500,
+    "image": "https://example.com/images/watch-18.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Longines HydroConquest",
+    "price": 1600,
+    "image": "https://example.com/images/watch-19.jpg"
+  },
+  {
+    "id": 20,
+    "name": "Bulova Precisionist",
+    "price": 500,
+    "image": "https://example.com/images/watch-20.jpg"
+  }
+]
+}
